@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+}
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #34495e;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+
+.section {
+    display: block;
+}
+
+.hidden {
+    display: none;
+}
+
+#map {
+    height: 400px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.card {
+    padding: 20px;
+    background: #ecf0f1;
+    border-radius: 10px;
+    width: 150px;
+    text-align: center;
+}
+
+canvas {
+    max-width: 600px;
+}

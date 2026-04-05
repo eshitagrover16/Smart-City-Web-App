@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart City Dashboard</title>
+
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>Smart City</h2>
+    <button onclick="showSection('map')">🗺️ Map</button>
+    <button onclick="showSection('traffic')">🚦 Traffic</button>
+    <button onclick="showSection('pollution')">🌫️ Pollution</button>
+</div>
+
+<div class="main">
+
+
+    <div id="mapSection" class="section">
+        <h2>Parking Finder</h2>
+        <div id="map"></div>
+    </div>
+
+  
+    <div id="trafficSection" class="section hidden">
+        <h2>Traffic Visualization</h2>
+        <canvas id="trafficChart"></canvas>
+    </div>
+
+    
+    <div id="pollutionSection" class="section hidden">
+        <h2>Pollution Dashboard</h2>
+        <div class="cards">
+            <div class="card">AQI: <span id="aqi">120</span></div>
+            <div class="card">PM2.5: <span id="pm25">60</span></div>
+            <div class="card">PM10: <span id="pm10">90</span></div>
+        </div>
+        <canvas id="pollutionChart"></canvas>
+    </div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
